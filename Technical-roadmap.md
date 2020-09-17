@@ -1,3 +1,4 @@
+## Overview
 Currently, the Nutshell project supports three instance types, namely in-order core, out-of-order core and 32-bit embedded core. Their features are shown in this table:
 |  Feature   | in-order core  | out-of-order core  | embedded core  |
 |  ----  | ----  | ----  | ----  |
@@ -9,3 +10,15 @@ Currently, the Nutshell project supports three instance types, namely in-order c
 | Boots Linux | √ | √ |  |
 | Boots Debian/Fedora | √ |  |  |
 | Maintenance plan | √ |  | √ |
+
+\* out-of-order core will not be maintained recently as a new high-performance OOO core is under development.
+
+## Optional Development Plans
+
+| Feature | Status |
+| ---- | ---- |
+| IEEE-754 compatible FPU support | Finished (ready to test on FPGA) |
+| RoCC-like instruction extension interface | WIP |
+| Low power design | WIP |
+| Frontend module/signal integration | WIP |
+
