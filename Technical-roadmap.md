@@ -13,12 +13,14 @@ Currently, the Nutshell project supports three instance types, namely in-order c
 
 \* out-of-order core will not be maintained recently as a new high-performance OOO core is under development.
 
-## Optional Development Plans
+## Wish List for NutShell
 
 | Feature | Status |
 | ---- | ---- |
 | IEEE-754 compatible FPU support | Finished (ready to test on FPGA) |
-| RoCC-like instruction extension interface | WIP |
-| Low power design | WIP |
+| RoCC-like instruction extension interface |  |
+| Low power design |  |
 | Frontend module/signal integration | WIP |
+| Memory bus migration to TileLink |  |
+| Multi-core support |  |
 
